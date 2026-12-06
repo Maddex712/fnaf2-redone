@@ -6,11 +6,17 @@
 
 Office above. Cameras below. Bring your own purchased Steam copy.
 
-[![Release](https://img.shields.io/badge/release-0.3.13-d8bc7e?style=flat-square)](https://github.com/Maddex712/fnaf2-redone/releases/latest)
+[![Stars](https://img.shields.io/github/stars/Maddex712/fnaf2-redone?style=flat-square&label=Stars&logo=github)](https://github.com/Maddex712/fnaf2-redone/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/Maddex712/fnaf2-redone/total?style=flat-square&label=Downloads&color=brightgreen)](https://github.com/Maddex712/fnaf2-redone/releases)
+[![Latest release](https://img.shields.io/github/v/release/Maddex712/fnaf2-redone?style=flat-square&label=Release)](https://github.com/Maddex712/fnaf2-redone/releases/latest)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-9bbe91?style=flat-square)](docs/INSTALL.md)
 [![AYN Thor](https://img.shields.io/badge/designed_for-AYN_Thor-a5a9b2?style=flat-square)](docs/COMPATIBILITY.md)
 
-### [Download APK](https://github.com/Maddex712/fnaf2-redone/releases/latest) · [Installation guide](docs/INSTALL.md) · [Report a bug](https://github.com/Maddex712/fnaf2-redone/issues/new)
+[![Download APK](https://img.shields.io/badge/Download-APK-008CFF?style=for-the-badge)](https://github.com/Maddex712/fnaf2-redone/releases/latest)
+[![WiiDS Discord](https://img.shields.io/badge/WiiDS%20Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/vTEKP8wpQm)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Maddex712-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/maddex712)
+
+### [Installation guide](docs/INSTALL.md) · [Report a bug](https://github.com/Maddex712/fnaf2-redone/issues/new)
 
 </div>
 
